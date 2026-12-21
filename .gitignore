@@ -1,0 +1,15 @@
+node_modules/
+dist/
+*.log
+.DS_Store
+.vscode/
+.idea/
+*.tsbuildinfo
+
+# 本机工具状态与手动打包产物
+.zcode/
+.v2c/
+packages/extension.zip
+
+# 商店提交清单：本机备查用，不入库
+packages/store-assets/LISTING.md

@@ -1,0 +1,230 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  width: 320px;
+  font-family: -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif;
+  font-size: 13px;
+  color: #1f2937;
+  padding: 14px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.header h1 {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* 「管理页」入口按钮：比主按钮弱一档，但不至于像次要文本 */
+.btn-admin {
+  padding: 3px 10px;
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 11px;
+}
+
+.btn-admin:hover {
+  background: #1d4ed8;
+}
+
+.badge {
+  font-size: 11px;
+  padding: 3px 8px;
+  border-radius: 10px;
+  color: #fff;
+}
+
+.badge-on {
+  background: #10b981;
+}
+
+.badge-off {
+  background: #9ca3af;
+}
+
+.badge-err {
+  background: #ef4444;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.row label {
+  white-space: nowrap;
+  color: #4b5563;
+}
+
+.row input {
+  width: 70px;
+  padding: 4px 6px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+.row input#host {
+  width: 96px;
+}
+
+.row button {
+  margin-left: auto;
+  padding: 4px 10px;
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.row button.btn-secondary {
+  margin-left: 0;
+  background: #f3f4f6;
+  color: #374151;
+  border: 1px solid #d1d5db;
+}
+
+.row button.btn-secondary:hover {
+  background: #e5e7eb;
+}
+
+.row button:hover {
+  background: #1d4ed8;
+}
+
+.section {
+  background: #f9fafb;
+  border: 1px solid #f3f4f6;
+  border-radius: 6px;
+  padding: 8px 10px;
+  margin-bottom: 12px;
+}
+
+.kv {
+  display: flex;
+  justify-content: space-between;
+  padding: 3px 0;
+}
+
+.kv span {
+  color: #6b7280;
+}
+
+.kv code {
+  font-size: 12px;
+  color: #111827;
+}
+
+.hint {
+  font-size: 11px;
+  color: #6b7280;
+  min-height: 16px;
+  margin-bottom: 8px;
+}
+
+.hint.error {
+  color: #ef4444;
+}
+
+.hint.ok {
+  color: #059669;
+}
+
+.help {
+  font-size: 12px;
+  color: #4b5563;
+}
+
+/* ---------- 运行日志 ---------- */
+.logs {
+  margin-bottom: 10px;
+}
+
+.logs summary {
+  cursor: pointer;
+  color: #2563eb;
+  font-size: 12px;
+}
+
+.log-box {
+  margin-top: 6px;
+  max-height: 160px;
+  overflow-y: auto;
+  background: #111827;
+  border-radius: 6px;
+  padding: 6px 8px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.log-line {
+  color: #d1d5db;
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+
+.log-line.log-info { color: #93c5fd; }
+.log-line.log-warn { color: #fcd34d; }
+.log-line.log-error { color: #f87171; }
+
+.log-empty {
+  color: #6b7280;
+}
+
+.btn-small {
+  margin-top: 6px;
+  padding: 3px 8px;
+  background: #f3f4f6;
+  color: #374151;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 11px;
+}
+
+.btn-small:hover {
+  background: #e5e7eb;
+}
+
+.help + .help {
+  margin-top: 8px;
+}
+
+.help summary {
+  cursor: pointer;
+  color: #2563eb;
+}
+
+.help ol {
+  margin: 8px 0 0 18px;
+  line-height: 1.6;
+}
+
+.help code {
+  background: #f3f4f6;
+  padding: 1px 4px;
+  border-radius: 3px;
+}

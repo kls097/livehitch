@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>Livehitch</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="header">
+    <h1>Livehitch</h1>
+    <div class="header-actions">
+      <button id="open-admin" class="btn-admin" title="打开 hub 管理页：运行日志 / IP 白名单">管理页</button>
+      <span id="status-badge" class="badge badge-off">未连接</span>
+    </div>
+  </div>
+
+  <div class="row">
+    <label for="host">服务器</label>
+    <input id="host" type="text" placeholder="127.0.0.1" />
+    <label for="port">端口</label>
+    <input id="port" type="number" min="1024" max="65535" placeholder="9223" />
+    <button id="save">保存</button>
+    <button id="reconnect" class="btn-secondary">重连</button>
+  </div>
+
+  <div class="section">
+    <div class="kv"><span>MCP 地址</span><code id="addr">ws://127.0.0.1:9223</code></div>
+    <div class="kv"><span>重连状态</span><code id="reconn">—</code></div>
+    <div class="kv"><span>已 attach 标签页</span><code id="attached">—</code></div>
+    <div class="kv"><span>事件订阅数</span><code id="subs">—</code></div>
+  </div>
+
+  <div class="hint" id="hint"></div>
+
+  <details class="logs" id="logs-panel">
+    <summary>运行日志（最近 <span id="log-count">0</span> 条）</summary>
+    <div class="log-box" id="log-box"></div>
+    <button id="clear-logs" class="btn-secondary btn-small">清空日志</button>
+  </details>
+
+  <details class="help">
+    <summary>使用帮助</summary>
+    <ol>
+      <li>在支持 MCP 的 AI 客户端里配置随附的 MCP server，指向本工具。</li>
+      <li>本面板端口需与 MCP server 的 <code>--ws-port</code> 一致（默认 9223）。</li>
+      <li>连接成功后，AI 助手即可调用导航、截图、执行脚本、cdp_command 等工具操作真实浏览器。</li>
+      <li>连接远程 hub 时，把「服务器」改成对方 IP；对方需在 <code>~/.livehitch/config.json</code> 把本机 IP 加入白名单。</li>
+    </ol>
+  </details>
+
+  <details class="help">
+    <summary>权限与安全说明</summary>
+    <ol>
+      <li>本扩展权限很高，请只连接你信任的 MCP server。</li>
+      <li>会调用浏览器的调试接口（chrome.debugger）：被调试的标签页顶部会出现浏览器自带的「正在调试」提示条，这是浏览器的安全提示，并非异常。</li>
+      <li>会读写 Cookie，并按 MCP 客户端下发的指令在网页里执行脚本、模拟点击与输入。</li>
+      <li>AI 打开的页面放在一个不抢焦点的后台窗口里（系统允许时会移到屏幕外），不会切换你正在看的页面。</li>
+      <li>数据只在本机（或你自行配置的 hub 主机）之间传输，不经过任何第三方服务器。</li>
+    </ol>
+  </details>
+
+  <script src="popup.js"></script>
+</body>
+</html>
