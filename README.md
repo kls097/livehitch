@@ -41,13 +41,13 @@
 
 ### 1. 安装 MCP Server
 
-MCP server 以 npm 包 `livehitch-mcp` 发布。npm 上能找到该包时，直接运行即可，无需克隆仓库：
+MCP server 已发布到 npm，包名 `livehitch-mcp`，直接运行即可，无需克隆仓库：
 
 ```bash
 npx livehitch-mcp        # MCP server 以 stdio 方式运行，通常由 MCP 客户端拉起
 ```
 
-若 npm 上还搜不到这个包，请从源码构建：
+也可以从源码构建：
 
 ```bash
 git clone https://github.com/kls097/livehitch.git livehitch && cd livehitch
@@ -56,6 +56,8 @@ npm run build          # 产出 packages/mcp-server/dist/index.js
 ```
 
 ### 2. 安装浏览器扩展
+
+Edge Add-ons 商店的版本已提交审核，通过后可以直接从商店安装；在此之前按下面的步骤从源码加载。
 
 1. 打开浏览器的扩展管理页（Edge：`edge://extensions/`，Chrome：`chrome://extensions/`）。
 2. 开启右上角「开发者模式」。

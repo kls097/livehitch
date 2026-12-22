@@ -1,8 +1,9 @@
 {
   "manifest_version": 3,
-  "name": "Livehitch – 真实浏览器 MCP 桥接",
+  "name": "__MSG_extName__",
   "version": "0.1.0",
-  "description": "把正在使用的浏览器经 MCP 接给本地 AI 助手：导航、截图、读写页面、执行脚本、抓包与完整 CDP 透传。基于 chrome.debugger，无需 9222 调试端口。",
+  "description": "__MSG_extDesc__",
+  "default_locale": "zh_CN",
   "minimum_chrome_version": "116",
   "permissions": ["debugger", "tabs", "cookies", "scripting", "storage", "alarms", "offscreen", "webRequest"],
   "host_permissions": ["<all_urls>"],

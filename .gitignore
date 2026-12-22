@@ -12,4 +12,4 @@ dist/
 packages/extension.zip
 
 # 商店提交清单：本机备查用，不入库
-packages/store-assets/LISTING.md
+packages/store-assets/*LISTING.md
